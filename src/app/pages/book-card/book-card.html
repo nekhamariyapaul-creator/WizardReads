@@ -1,0 +1,24 @@
+<div class="card" style="width:18rem;">
+
+  <img 
+  src="https://covers.openlibrary.org/b/id/{{bookData.cover_i}}-L.jpg"
+  class="card-img-top">
+
+  <div class="card-body">
+
+    <h5>{{bookData.title}}</h5>
+
+    <p>{{bookData.author_name?.[0]}}</p>
+
+    <p>{{bookData.first_publish_year}}</p>
+
+   <a class="btn btn-primary"
+   [routerLink]="['/single-page', bookData.key.replace('/works/','')]">
+
+  Read More
+
+</a>
+
+  </div>
+
+</div>

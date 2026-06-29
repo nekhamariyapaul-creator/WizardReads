@@ -1,1 +1,50 @@
-/* You can add global styles to this file, and also import other style files */
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #050B1A;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.btn-primary{
+    background-color: white !important;
+    color: black !important;
+    border: none !important;
+    border-radius: 6px;
+    font-weight: 600;
+    padding: 8px 18px;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover{
+    background-color: #d9d9d9 !important;
+}
+.carousel{
+    margin-top: 20px;
+}
+
+.carousel img{
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.carousel-caption{
+    bottom: 120px;
+}
+
+.carousel-caption h1{
+    font-size: 55px;
+    font-weight: bold;
+    color: white;
+}
+.navbar-brand,
+h1,
+h2,
+.carousel-caption h1{
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+}

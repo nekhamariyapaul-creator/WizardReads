@@ -1,0 +1,24 @@
+.card{
+    background: transparent !important;
+    border: none !important;
+    color: white;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+
+
+.card img{
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-body{
+    text-align: center;
+}
+
+.card-title{
+    margin-top: 15px;
+    font-size: 20px;
+}

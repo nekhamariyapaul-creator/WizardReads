@@ -1,0 +1,22 @@
+
+
+.accordion-button{
+    background-color: #081120 !important;
+    color: white !important;
+    font-size: 18px;
+    font-weight: 500;
+}
+.accordion-button:not(.collapsed){
+    background-color: #0D162B !important;
+    color: white !important;
+}
+.accordion-body{
+    background-color: #050B1A !important;
+    color: #d9d9d9 !important;
+}
+.accordion-button:focus{
+    box-shadow: none !important;
+}
+.accordion-button::after{
+    filter: brightness(0) invert(1);
+}

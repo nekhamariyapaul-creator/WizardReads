@@ -1,0 +1,21 @@
+<div class="container mt-5">
+
+  <div class="row">
+
+    @for(item of books; track item.cover_i){
+
+      <div class="col-md-4 mb-3">
+
+        <app-book-card
+        [bookData]="item">
+        </app-book-card>
+
+      </div>
+
+    }
+
+ 
+
+  </div>
+
+</div>

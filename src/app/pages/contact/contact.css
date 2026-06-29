@@ -1,0 +1,11 @@
+.form-control{
+    background-color: #0D162B !important;
+    color: white !important;
+    border: 1px solid #2c3446 !important;
+}
+
+.form-control:focus{
+    box-shadow: none !important;
+    background-color: #0D162B !important;
+    color: white !important;
+}
